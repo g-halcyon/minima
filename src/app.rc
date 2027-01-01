@@ -1,0 +1,26 @@
+1 24 "minima.manifest"
+101 ICON "..\\assets\\minima.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "g-halcyon"
+      VALUE "FileDescription", "Minima"
+      VALUE "FileVersion", "1.1.0"
+      VALUE "ProductName", "Minima"
+      VALUE "ProductVersion", "1.1.0"
+      VALUE "OriginalFilename", "minima.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

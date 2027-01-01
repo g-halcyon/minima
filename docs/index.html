@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minima, a small browser that remembers what you read</title>
+<meta name="description" content="A 1.9 MB browser for Windows. It blocks ads and trackers, keeps a searchable memory of the pages you read, and answers questions with an AI that runs on your own PC.">
+<link rel="canonical" href="https://g-halcyon.github.io/minima/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://g-halcyon.github.io/minima/">
+<meta property="og:title" content="Minima, a small browser that remembers what you read">
+<meta property="og:description" content="Blocks ads, keeps a searchable memory of what you read, and answers questions with an AI that runs on your own PC.">
+<meta property="og:image" content="https://g-halcyon.github.io/minima/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="font/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Main">
+    <a class="brand" href="#top" id="top"><img src="img/icon.png" alt="" width="32" height="32">Minima</a>
+    <div>
+      <a class="wide" href="#features">Features</a>
+      <a class="wide" href="#privacy">Privacy</a>
+      <a class="wide" href="#platforms">Platforms</a>
+      <a href="https://github.com/g-halcyon/minima">Source on GitHub</a>
+    </div>
+  </nav>
+
+  <div class="pitch">
+    <h1>A small browser that remembers what you read</h1>
+    <div>
+      <p>Minima blocks ads and trackers, can search the text of articles you have read, and answers questions about them with an AI that runs on your own PC.</p>
+      <a class="button" href="https://github.com/g-halcyon/minima/releases/latest/download/minima.exe">Download for Windows</a>
+      <p class="note">1.9 MB. Windows 10 and 11, 64-bit. Free for personal use.</p>
+    </div>
+  </div>
+
+  <picture>
+    <source media="(max-width: 640px)" srcset="img/sidebar.webp" width="900" height="1114">
+    <img class="shot" src="img/window.webp" srcset="img/window-1100.webp 1100w, img/window.webp 2200w" sizes="(max-width: 1240px) 90vw, 1180px" width="2200" height="1377"
+         alt="Minima showing the Wikipedia article on tides, with a side panel where the on-device AI explains spring and neap tides from that page.">
+  </picture>
+</header>
+
+<main id="features">
+  <section class="row">
+    <div>
+      <h2>Ask the pages you’ve read</h2>
+      <p>Turn on Memory and Minima keeps the text of the articles you open, in a file on your PC. Later you can search for “that piece about sourdough” from the address bar, or ask a question and get a short answer that links to the page it came from.</p>
+      <p>If nothing you have read covers the question, it says so. Sign-in, payment, mail and chat pages are never kept, and you can forget one page, one site or everything.</p>
+    </div>
+    <img class="shot" src="img/memory.webp" width="1200" height="1251" loading="lazy"
+         alt="The question “What makes sourdough bread taste sour?” answered in two sentences, with a numbered link to the Wikipedia page on sourdough.">
+  </section>
+
+  <section class="row flip">
+    <div>
+      <h2>An AI that stays on your PC</h2>
+      <p>Open the side panel to summarize the page in front of you or ask about it. The model is Gemma 3 1B, a free download of about 800 MB that Minima fetches only if you turn AI on. After that, questions and pages never leave your computer.</p>
+      <p>It is a small model and it does get things wrong, so check anything that matters. It uses about 1 GB of memory while working and unloads itself when idle. One switch turns every AI feature off.</p>
+      <h3>One box for everything</h3>
+      <p>Press <kbd>Ctrl</kbd> <kbd>K</kbd> and type: run a command, jump to an open tab, search what you’ve read or ask the AI.</p>
+    </div>
+    <img class="shot" src="img/palette.webp" width="1200" height="896" loading="lazy"
+         alt="The command box with “spring tide” typed in, offering to search pages you’ve read, ask them, or ask the AI.">
+  </section>
+</main>
+
+<section class="band block">
+  <h2>Ads and trackers, stopped before they load</h2>
+  <dl>
+    <div><dt>144,000</dt><dd>rules from EasyList and EasyPrivacy, the lists most ad blockers use</dd></div>
+    <div><dt>4 days</dt><dd>between automatic list updates, or update whenever you like in Settings</dd></div>
+    <div><dt>1 click</dt><dd>on the shield pauses blocking for a site that needs it, and Minima remembers</dd></div>
+  </dl>
+  <p>Blocking is built in, not an extension. It also hides the empty boxes ads leave behind and stops pop-ups you didn’t ask for. The shield counts what was blocked on each page.</p>
+</section>
+
+<section class="row">
+  <div>
+    <h2>Just the article</h2>
+    <p>Press <kbd>F9</kbd> and the menus, banners and sidebars go away. Choose the text size, serif or sans, and a light, sepia or dark page. Minima can also read the article aloud with the voices already on your device.</p>
+  </div>
+  <img class="shot" src="img/reader.webp" width="1200" height="1251" loading="lazy"
+       alt="Reader view of the tides article: large serif text on a dark page with controls for listening, text size, font and theme.">
+</section>
+
+<section class="band private">
+  <div class="row">
+    <div>
+      <h2>Private tabs, next to your normal ones</h2>
+      <p>Press <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd> for a tab with its own cookies. Minima keeps no history, Memory, site data or passwords from it; the cookies go when the last private tab closes. Only files you download and pages you bookmark stay.</p>
+      <p>Websites, your network and your internet provider can still see what you do there. Minima says so on the tab itself.</p>
+    </div>
+    <img class="shot" src="img/private.webp" width="1200" height="1251" loading="lazy"
+         alt="A purple private tab beside normal tabs, listing what Minima won’t keep and who can still see your activity.">
+  </div>
+</section>
+
+<section class="plain">
+  <h2>And the things you expect every day</h2>
+  <ul class="list">
+    <li><b>Moves in with you.</b> Imports bookmarks and history from Edge, Chrome, Brave, Vivaldi and Firefox.</li>
+    <li><b>Tabs that behave.</b> Pin them, mute them, drag them, reopen them, and get them back after a restart.</li>
+    <li><b>Easy on memory.</b> Tabs you haven’t used for ten minutes go to sleep.</li>
+    <li><b>Passwords.</b> Saved and filled for you, encrypted by Windows.</li>
+    <li><b>Extensions.</b> One-click uBlock Origin Lite, Stylus and Violentmonkey, or load your own.</li>
+    <li><b>Zoom per site.</b> Set it once and the site opens that way next time.</li>
+    <li><b>Find, print, download.</b> <kbd>Ctrl</kbd> <kbd>F</kbd>, <kbd>Ctrl</kbd> <kbd>P</kbd> and <kbd>Ctrl</kbd> <kbd>J</kbd>, where you’d look for them.</li>
+    <li><b>Light and dark.</b> Follows Windows, and can be your default browser.</li>
+  </ul>
+</section>
+
+<section class="plain" id="privacy">
+  <h2>Everything Minima connects to</h2>
+  <p>There is no account and no usage tracking. Apart from the sites you visit, these are the only connections Minima makes.</p>
+  <table>
+    <thead><tr><th>Where</th><th>Why</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td>Your search engine</td><td>Mojeek unless you pick another</td><td>When you search</td></tr>
+      <tr><td>easylist.to</td><td>Ad-blocking lists</td><td>Every four days</td></tr>
+      <tr><td>Hugging Face, GitHub</td><td>The AI model and the program that runs it</td><td>Once, if you turn AI on</td></tr>
+      <tr><td>GitHub</td><td>New versions, catalog extensions</td><td>When you press the button</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Minima draws pages with WebView2, the Chromium engine built into Windows. Microsoft’s engine makes some connections of its own, such as SmartScreen safety checks.</p>
+</section>
+
+<section class="band get" id="platforms">
+  <h2>Get Minima</h2>
+  <div class="platforms">
+    <div>
+      <h3>Windows</h3>
+      <p>The full browser, as one file with nothing to install. The download isn’t code-signed yet, so Windows may warn you the first time: choose <b>More info</b>, then <b>Run anyway</b>.</p>
+      <a class="button" href="https://github.com/g-halcyon/minima/releases/latest/download/minima.exe">Download for Windows</a>
+    </div>
+    <div>
+      <h3>Android</h3>
+      <p>An early preview with tabs, private search, ad blocking and on-device AI. Memory, reader view and the other newer features aren’t in it yet.</p>
+      <a class="button quiet" href="https://github.com/g-halcyon/minima/releases/download/v1.0.0/app-debug.apk">Download preview APK (26 MB)</a>
+    </div>
+    <div>
+      <h3>Linux and macOS</h3>
+      <p>The code is written but hasn’t been compiled on either system, so there is nothing to download yet. Help is welcome.</p>
+      <a class="button quiet" href="https://github.com/g-halcyon/minima/blob/main/PORTING.md">Read the porting notes</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Minima is source-available under the <a href="https://github.com/g-halcyon/minima/blob/main/LICENSE">PolyForm Noncommercial License</a>: free for personal, study and hobby use. Companies need a <a href="https://github.com/g-halcyon/minima/blob/main/LICENSE-COMMERCIAL.md">commercial license</a>.</p>
+  <p><a href="https://github.com/g-halcyon/minima">Source</a> <a href="https://github.com/g-halcyon/minima/releases">Releases</a> <a href="https://github.com/g-halcyon/minima/issues">Report a problem</a></p>
+  <p class="note">Screenshots show real pages and real, unedited answers. Article text from Wikipedia, CC BY-SA 4.0. This page loads nothing from other sites.</p>
+</footer>
+
+</body>
+</html>
